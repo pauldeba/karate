@@ -17,7 +17,7 @@
         <skip.surefire.tests>false</skip.surefire.tests>
         <karate.version>0.9.6.RC2</karate.version>
         <oracle.ojdbc8.version>12.2.0.1.0</oracle.ojdbc8.version>
-        <mssql.jdbc.version>8.2.0.jre8</mssql.jdbc.version>
+        <mssql.jdbc.version>11.1.0.jre8-preview</mssql.jdbc.version>
         <spring.version>5.2.5.RELEASE</spring.version>
     </properties>
 
